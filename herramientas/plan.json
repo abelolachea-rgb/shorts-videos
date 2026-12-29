@@ -1,0 +1,422 @@
+[
+ {
+  "n": 1,
+  "id": "s3",
+  "utc": "2026-12-30T00:43:00+00:00",
+  "titulo": "1 céntimo que se dobla cada día: ¿cuánto hay el día 30?",
+  "descripcion": "Ejemplo matemático, no una inversión. #shorts #curiosidades"
+ },
+ {
+  "n": 2,
+  "id": "s4",
+  "utc": "2026-12-30T18:43:00+00:00",
+  "titulo": "Cuando miras el Sol, ves el pasado ☀️",
+  "descripcion": "Distancias medias. #shorts #curiosidades"
+ },
+ {
+  "n": 3,
+  "id": "s5",
+  "utc": "2026-12-31T00:43:00+00:00",
+  "titulo": "Con 23 personas, ¿dos cumplen años el mismo día? 🎂",
+  "descripcion": "365 días igual de probables. #shorts #curiosidades"
+ },
+ {
+  "n": 4,
+  "id": "s6",
+  "utc": "2026-12-31T18:43:00+00:00",
+  "titulo": "Tu baraja quizá nunca se ha repetido 🃏",
+  "descripcion": "Formas de ordenar cartas distintas. #shorts #curiosidades"
+ },
+ {
+  "n": 5,
+  "id": "s7",
+  "utc": "2027-01-01T00:43:00+00:00",
+  "titulo": "¿Cuántas veces late tu corazón en la vida? ❤️",
+  "descripcion": "Estimación: 70 latidos por minuto. #shorts #curiosidades"
+ },
+ {
+  "n": 6,
+  "id": "d01",
+  "utc": "2027-01-01T18:43:00+00:00",
+  "titulo": "Gasta 1.000 dólares al día: ¿cuánto te duran mil millones? 💸",
+  "descripcion": "Gastando 1.000 dólares cada día. #shorts #dinero"
+ },
+ {
+  "n": 7,
+  "id": "e01",
+  "utc": "2027-01-02T00:43:00+00:00",
+  "titulo": "Conducir hasta el Sol: ¿cuánto tardarías? 🚗",
+  "descripcion": "A 100 km/h sin parar. #shorts #espacio"
+ },
+ {
+  "n": 8,
+  "id": "m01",
+  "utc": "2027-01-02T18:43:00+00:00",
+  "titulo": "El truco del ajedrez que arruinó a un rey ♟️",
+  "descripcion": "Leyenda: 1 grano en la primera casilla y el doble en cada una. #shorts #matematicas"
+ },
+ {
+  "n": 9,
+  "id": "v01",
+  "utc": "2027-01-03T00:43:00+00:00",
+  "titulo": "Un grifo que gotea gasta todo esto 💧",
+  "descripcion": "1 gota por segundo de 0,05 ml. #shorts #curiosidades"
+ },
+ {
+  "n": 10,
+  "id": "t01",
+  "utc": "2027-01-03T18:43:00+00:00",
+  "titulo": "¿Cuántos años de tu vida pasas durmiendo? 😴",
+  "descripcion": "Durmiendo 8 horas al día. #shorts #tiempo"
+ },
+ {
+  "n": 11,
+  "id": "c01",
+  "utc": "2027-01-04T00:43:00+00:00",
+  "titulo": "¿Cuántas veces respiras en tu vida? 🌬️",
+  "descripcion": "15 respiraciones por minuto. #shorts #cuerpohumano"
+ },
+ {
+  "n": 12,
+  "id": "d02",
+  "utc": "2027-01-04T18:43:00+00:00",
+  "titulo": "Ganas 1 dólar por segundo: ¿cuándo tienes mil millones?",
+  "descripcion": "Sin gastar nada y sin impuestos. #shorts #dinero"
+ },
+ {
+  "n": 13,
+  "id": "e02",
+  "utc": "2027-01-05T00:43:00+00:00",
+  "titulo": "En avión a la Luna: ¿cuántos días? ✈️",
+  "descripcion": "A 900 km/h sin parar; un avión no puede volar en el espacio. #shorts #espacio"
+ },
+ {
+  "n": 14,
+  "id": "m02",
+  "utc": "2027-01-05T18:43:00+00:00",
+  "titulo": "¿Cuánto suman todos los números del 1 al 1.000? ➕",
+  "descripcion": "Fórmula: n × (n + 1) / 2. #shorts #matematicas"
+ },
+ {
+  "n": 15,
+  "id": "v02",
+  "utc": "2027-01-06T00:43:00+00:00",
+  "titulo": "El agua que gastas en la ducha 🚿",
+  "descripcion": "10 litros por minuto durante 10 minutos. #shorts #curiosidades"
+ },
+ {
+  "n": 16,
+  "id": "d03",
+  "utc": "2027-01-06T18:43:00+00:00",
+  "titulo": "¿Hasta dónde llega un billón en billetes de 1? 🚀",
+  "descripcion": "Billete de dólar: 0,109 mm de grosor. #shorts #dinero"
+ },
+ {
+  "n": 17,
+  "id": "t02",
+  "utc": "2027-01-07T00:43:00+00:00",
+  "titulo": "Los años que se lleva tu móvil 📱",
+  "descripcion": "Usándolo 4 horas al día. #shorts #tiempo"
+ },
+ {
+  "n": 18,
+  "id": "e03",
+  "utc": "2027-01-07T18:43:00+00:00",
+  "titulo": "Caminar hasta la Luna 🚶",
+  "descripcion": "A 5 km/h sin parar. #shorts #espacio"
+ },
+ {
+  "n": 19,
+  "id": "m03",
+  "utc": "2027-01-08T00:43:00+00:00",
+  "titulo": "Un secreto tarda 33 horas en llegar a todo el mundo 🤫",
+  "descripcion": "Cada persona se lo cuenta a una nueva cada hora. #shorts #matematicas"
+ },
+ {
+  "n": 20,
+  "id": "v03",
+  "utc": "2027-01-08T18:43:00+00:00",
+  "titulo": "Hablas 73 libros al año 🗣️",
+  "descripcion": "16.000 palabras al día; libro de 80.000 palabras. #shorts #curiosidades"
+ },
+ {
+  "n": 21,
+  "id": "d04",
+  "utc": "2027-01-09T00:43:00+00:00",
+  "titulo": "¿Cuánto pesa un millón de dólares? 💵",
+  "descripcion": "Cada billete pesa cerca de 1 gramo. #shorts #dinero"
+ },
+ {
+  "n": 22,
+  "id": "c02",
+  "utc": "2027-01-09T18:43:00+00:00",
+  "titulo": "¿Cuántas veces parpadeas? 👁️",
+  "descripcion": "15 parpadeos por minuto, 16 horas despierto. #shorts #cuerpohumano"
+ },
+ {
+  "n": 23,
+  "id": "d05",
+  "utc": "2027-01-10T00:43:00+00:00",
+  "titulo": "Guarda 5 dólares al día: mira cuánto tienes en 40 años",
+  "descripcion": "Sin intereses. #shorts #dinero"
+ },
+ {
+  "n": 24,
+  "id": "e04",
+  "utc": "2027-01-10T18:43:00+00:00",
+  "titulo": "La luz da la vuelta al mundo en un parpadeo ⚡",
+  "descripcion": "Velocidad de la luz en el vacío. #shorts #espacio"
+ },
+ {
+  "n": 25,
+  "id": "m04",
+  "utc": "2027-01-11T00:43:00+00:00",
+  "titulo": "Si todos se dan la mano en una fiesta... 🤝",
+  "descripcion": "Cada pareja se saluda una vez. #shorts #matematicas"
+ },
+ {
+  "n": 26,
+  "id": "v04",
+  "utc": "2027-01-11T18:43:00+00:00",
+  "titulo": "10 páginas al día cambian esto 📚",
+  "descripcion": "Libros de 300 páginas. #shorts #curiosidades"
+ },
+ {
+  "n": 27,
+  "id": "t03",
+  "utc": "2027-01-12T00:43:00+00:00",
+  "titulo": "Tu vida entera cabe en este número",
+  "descripcion": "Vida de 80 años. #shorts #tiempo"
+ },
+ {
+  "n": 28,
+  "id": "d06",
+  "utc": "2027-01-12T18:43:00+00:00",
+  "titulo": "100 dólares al mes durante 40 años: el resultado sorprende",
+  "descripcion": "Ejemplo con 7 % anual fijo. La inversión real sube y baja; no es una recomendación. #shorts #dinero"
+ },
+ {
+  "n": 29,
+  "id": "e05",
+  "utc": "2027-01-13T00:43:00+00:00",
+  "titulo": "¿Cuánto pesarías en Júpiter? 🪐",
+  "descripcion": "Lo que marcaría la báscula a una persona de 70 kg. #shorts #espacio"
+ },
+ {
+  "n": 30,
+  "id": "m05",
+  "utc": "2027-01-13T18:43:00+00:00",
+  "titulo": "¿Es segura tu contraseña? 🔐",
+  "descripcion": "Número de combinaciones posibles. #shorts #matematicas"
+ },
+ {
+  "n": 31,
+  "id": "v05",
+  "utc": "2027-01-14T00:43:00+00:00",
+  "titulo": "Mejora un 1 % cada día: el resultado en un año 📈",
+  "descripcion": "Cálculo matemático de interés compuesto. #shorts #curiosidades"
+ },
+ {
+  "n": 32,
+  "id": "d07",
+  "utc": "2027-01-14T18:43:00+00:00",
+  "titulo": "¿Cuánto tarda tu dinero en duplicarse?",
+  "descripcion": "Interés compuesto anual fijo; ejemplo matemático. #shorts #dinero"
+ },
+ {
+  "n": 33,
+  "id": "t04",
+  "utc": "2027-01-15T00:43:00+00:00",
+  "titulo": "¿Cuánto tiempo pasas comiendo en tu vida? 🍝",
+  "descripcion": "Comiendo 1 hora y media al día. #shorts #tiempo"
+ },
+ {
+  "n": 34,
+  "id": "c03",
+  "utc": "2027-01-15T18:43:00+00:00",
+  "titulo": "Con tus pasos das la vuelta al mundo 👟",
+  "descripcion": "8.000 pasos al día de 70 cm. #shorts #cuerpohumano"
+ },
+ {
+  "n": 35,
+  "id": "e06",
+  "utc": "2027-01-16T00:43:00+00:00",
+  "titulo": "¿Cuántas Tierras caben en el Sol? ☀️",
+  "descripcion": "Comparando volúmenes. #shorts #espacio"
+ },
+ {
+  "n": 36,
+  "id": "m06",
+  "utc": "2027-01-16T18:43:00+00:00",
+  "titulo": "El cubo de Rubik tiene más combinaciones de las que crees 🧩",
+  "descripcion": "1 trillón = un millón de billones. #shorts #matematicas"
+ },
+ {
+  "n": 37,
+  "id": "v06",
+  "utc": "2027-01-17T00:43:00+00:00",
+  "titulo": "Calcula a qué distancia cayó el rayo ⛈️",
+  "descripcion": "Sonido a 343 m/s. #shorts #curiosidades"
+ },
+ {
+  "n": 38,
+  "id": "d08",
+  "utc": "2027-01-17T18:43:00+00:00",
+  "titulo": "Tus 100 dólares valen menos cada año 📉",
+  "descripcion": "Ejemplo con inflación fija del 3 % anual. #shorts #dinero"
+ },
+ {
+  "n": 39,
+  "id": "t05",
+  "utc": "2027-01-18T00:43:00+00:00",
+  "titulo": "El tiempo que pasas cepillándote los dientes 🪥",
+  "descripcion": "4 minutos al día. #shorts #tiempo"
+ },
+ {
+  "n": 40,
+  "id": "e07",
+  "utc": "2027-01-18T18:43:00+00:00",
+  "titulo": "¿Qué edad tienes en otros planetas? 👽",
+  "descripcion": "Persona de 30 años terrestres. #shorts #espacio"
+ },
+ {
+  "n": 41,
+  "id": "m07",
+  "utc": "2027-01-19T00:43:00+00:00",
+  "titulo": "¿Cuánto cuesta sacar todo seises? 🎲",
+  "descripcion": "Promedio de tiradas. #shorts #matematicas"
+ },
+ {
+  "n": 42,
+  "id": "v07",
+  "utc": "2027-01-19T18:43:00+00:00",
+  "titulo": "¿Cuánto caes en 10 segundos? 🪂",
+  "descripcion": "Caída libre sin contar el aire. #shorts #curiosidades"
+ },
+ {
+  "n": 43,
+  "id": "d09",
+  "utc": "2027-01-20T00:43:00+00:00",
+  "titulo": "La probabilidad real de ganar la lotería 🎟️",
+  "descripcion": "Lotería de 6 números entre 49. #shorts #dinero"
+ },
+ {
+  "n": 44,
+  "id": "c04",
+  "utc": "2027-01-20T18:43:00+00:00",
+  "titulo": "Si nunca te cortaras el pelo... 💇",
+  "descripcion": "1,25 cm al mes; en la realidad el pelo se cae antes. #shorts #cuerpohumano"
+ },
+ {
+  "n": 45,
+  "id": "d10",
+  "utc": "2027-01-21T00:43:00+00:00",
+  "titulo": "Tu café diario cuesta más de lo que crees ☕",
+  "descripcion": "Café de 3 dólares, todos los días. #shorts #dinero"
+ },
+ {
+  "n": 46,
+  "id": "e08",
+  "utc": "2027-01-21T18:43:00+00:00",
+  "titulo": "Ahora mismo te mueves a esta velocidad 😱",
+  "descripcion": "Valores aproximados. #shorts #espacio"
+ },
+ {
+  "n": 47,
+  "id": "m08",
+  "utc": "2027-01-22T00:43:00+00:00",
+  "titulo": "¿Puedes sacar 20 caras seguidas? 🪙",
+  "descripcion": "Moneda equilibrada; probabilidad: 1 entre este número. #shorts #matematicas"
+ },
+ {
+  "n": 48,
+  "id": "v08",
+  "utc": "2027-01-22T18:43:00+00:00",
+  "titulo": "¿Cuánto ocupan todas tus fotos? 📸",
+  "descripcion": "10 fotos al día de 4 MB. #shorts #curiosidades"
+ },
+ {
+  "n": 49,
+  "id": "t06",
+  "utc": "2027-01-23T00:43:00+00:00",
+  "titulo": "El universo en un año: tú apareces al final 🌌",
+  "descripcion": "Universo de 13.800 millones de años comprimido en un año. #shorts #tiempo"
+ },
+ {
+  "n": 50,
+  "id": "d11",
+  "utc": "2027-01-23T18:43:00+00:00",
+  "titulo": "Así crece una deuda de 1.000 dólares ⚠️",
+  "descripcion": "Ejemplo: 30 % anual, capitalización mensual, sin pagar nada. #shorts #dinero"
+ },
+ {
+  "n": 51,
+  "id": "e09",
+  "utc": "2027-01-24T00:43:00+00:00",
+  "titulo": "Si el Sol fuera un balón de fútbol ⚽",
+  "descripcion": "Sol a escala de 22 cm. #shorts #espacio"
+ },
+ {
+  "n": 52,
+  "id": "m09",
+  "utc": "2027-01-24T18:43:00+00:00",
+  "titulo": "Una bacteria se convierte en mil millones en 10 horas 🦠",
+  "descripcion": "Duplicándose cada 20 minutos en condiciones ideales. #shorts #matematicas"
+ },
+ {
+  "n": 53,
+  "id": "v09",
+  "utc": "2027-01-25T00:43:00+00:00",
+  "titulo": "¿Cuánto tiempo es un millón de visitas? ▶️",
+  "descripcion": "Vídeo de 30 segundos visto entero. #shorts #curiosidades"
+ },
+ {
+  "n": 54,
+  "id": "d12",
+  "utc": "2027-01-25T18:43:00+00:00",
+  "titulo": "Si repartes mil millones, ¿cuánto toca a cada uno?",
+  "descripcion": "Población mundial: unos 8.200 millones. #shorts #dinero"
+ },
+ {
+  "n": 55,
+  "id": "c05",
+  "utc": "2027-01-26T00:43:00+00:00",
+  "titulo": "Tu corazón llena piscinas olímpicas 🏊",
+  "descripcion": "5 litros por minuto; piscina de 2,5 millones de litros. #shorts #cuerpohumano"
+ },
+ {
+  "n": 56,
+  "id": "t07",
+  "utc": "2027-01-26T18:43:00+00:00",
+  "titulo": "La Tierra en 24 horas: ¿cuándo mueren los dinosaurios? 🦖",
+  "descripcion": "Tierra de 4.540 millones de años comprimida en un día. #shorts #tiempo"
+ },
+ {
+  "n": 57,
+  "id": "e10",
+  "utc": "2027-01-27T00:43:00+00:00",
+  "titulo": "La luz del Sol tarda horas en llegar a Plutón",
+  "descripcion": "Distancias medias al Sol. #shorts #espacio"
+ },
+ {
+  "n": 58,
+  "id": "m10",
+  "utc": "2027-01-27T18:43:00+00:00",
+  "titulo": "Necesitaste miles de abuelos para existir 👵",
+  "descripcion": "Cálculo teórico; en la práctica muchos antepasados se repiten. #shorts #matematicas"
+ },
+ {
+  "n": 59,
+  "id": "v10",
+  "utc": "2027-01-28T00:43:00+00:00",
+  "titulo": "Usain Bolt corriendo hasta la Luna 🏃",
+  "descripcion": "A su media del récord de 100 m: 37,6 km/h. #shorts #curiosidades"
+ },
+ {
+  "n": 60,
+  "id": "d13",
+  "utc": "2027-01-28T18:43:00+00:00",
+  "titulo": "Si todo el mundo te diera 1 céntimo... 🌍",
+  "descripcion": "Población mundial: unos 8.200 millones. #shorts #dinero"
+ }
+]
