@@ -1,0 +1,58 @@
+[
+ {
+  "archivo": "semana1/1_segundos.mp4",
+  "titulo": "¿Cuánto dura un billón de segundos? 🤯",
+  "descripcion": "Un millón son días. Un billón (un millón de millones)... no te lo esperas. #shorts #curiosidades",
+  "estado": "subido_privado",
+  "aprobado": true,
+  "youtube_id": "KkKApOVMTC8"
+ },
+ {
+  "archivo": "semana1/2_papel.mp4",
+  "titulo": "Dobla un papel 42 veces y llegas a la Luna 🌙",
+  "descripcion": "Cálculo teórico con un papel de 0,1 mm: el grosor se duplica en cada pliegue. #shorts #matematicas",
+  "estado": "subiendo",
+  "aprobado": true,
+  "youtube_id": null
+ },
+ {
+  "archivo": "semana1/3_centimo.mp4",
+  "titulo": "1 céntimo que se dobla cada día: ¿cuánto hay el día 30?",
+  "descripcion": "El día 1 hay 1 céntimo de dólar y se duplica cada día. Es un ejemplo matemático, no una inversión. #shorts #matematicas",
+  "estado": "pendiente",
+  "aprobado": true,
+  "youtube_id": null
+ },
+ {
+  "archivo": "semana1/4_luz.mp4",
+  "titulo": "Cuando miras el Sol, ves el pasado ☀️",
+  "descripcion": "Lo que tarda la luz en llegar desde la Luna, el Sol y Próxima Centauri. #shorts #espacio",
+  "estado": "pendiente",
+  "aprobado": true,
+  "youtube_id": null
+ },
+ {
+  "archivo": "semana1/5_cumple.mp4",
+  "titulo": "Con 23 personas, ¿dos cumplen años el mismo día? 🎂",
+  "descripcion": "La paradoja del cumpleaños. Cálculo con 365 días igual de probables. #shorts #curiosidades",
+  "estado": "pendiente",
+  "aprobado": true,
+  "youtube_id": null
+ },
+ {
+  "archivo": "semana1/6_cartas.mp4",
+  "titulo": "Tu baraja quizá nunca se ha repetido 🃏",
+  "descripcion": "Las formas de ordenar 52 cartas son un número de 68 cifras. #shorts #matematicas",
+  "estado": "pendiente",
+  "aprobado": true,
+  "youtube_id": null
+ },
+ {
+  "archivo": "semana1/7_corazon.mp4",
+  "titulo": "¿Cuántas veces late tu corazón en la vida? ❤️",
+  "descripcion": "Estimación con 70 latidos por minuto; varía según la persona. #shorts #cuerpohumano",
+  "estado": "pendiente",
+  "aprobado": true,
+  "youtube_id": null
+ }
+]
